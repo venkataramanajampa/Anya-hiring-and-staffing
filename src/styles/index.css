@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* reusable utilities */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-brand px-5 py-3 font-medium text-white shadow-smooth hover:bg-brand-dark transition;
+}
+.card {
+  @apply rounded-2xl border border-gray-100 bg-white shadow-smooth;
+}
+.section {
+  @apply py-12 md:py-20;
+}
